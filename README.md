@@ -2,7 +2,7 @@
 
 Computer verifications for the paper on the liftings of the Nichols algebras
 **B(HV3)** and **B(HV4)** over epimorphic images of the group Γ3
-(Omar Steven Gutiérrez — *add co-authors and the arXiv link here*).
+(Omar Steven Gutiérrez — Ivan angiono and the arXiv link here*).
 
 HV3 and HV4 are Weyl-equivalent braided vector spaces; both Nichols algebras
 have dimension 2304. Each folder contains independent scripts that check the
@@ -67,6 +67,3 @@ comment right above it.
 * **Readable output:** every check prints a YES/NO line, and formulas are
   printed in LaTeX.
 
-## License
-
-*(choose one, e.g. MIT or CC BY 4.0)*
