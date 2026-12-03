@@ -1,0 +1,24 @@
+Computing Groebner bases ...
+============================================================================
+ HV4 - correction terms        case C:  q1 = i
+============================================================================
+
+Step k = 6   (stratum G'_5,  r = x14^2;  in E_5 (x) B_5)
+   Does rho(t) = t (x) 1 + 1 (x) r hold?
+   without correction:  t = y14^2...................... YES
+   with correction:     t = y14^2 - lambda4 y14........ YES
+      t = y_{14}^2-\lambda_4\,y_{14}
+
+Step k = 7   (stratum G'_6,  r = r'_2, r'_3;  in E_6 (x) B_6)
+   Does rho(t) = t (x) 1 + 1 (x) r hold?
+   without correction:  t = r'_2....................... YES
+   with correction:     t = t'_2....................... YES
+   with correction:     t = t'_3....................... YES
+      t'_2 = r'_2-\lambda_4\,(y_{14}+y_{24}+y_{34}),\qquad t'_3 = q_2^{-1}\,g\cdot t'_2
+
+Step k = 8   (stratum G'_7,  r = u;  in E_7 (x) B_7)
+   Does rho(t) = t (x) 1 + 1 (x) r hold?
+   without correction:  t = u_y........................ YES
+      no correction is needed in this case:  u~ = u_y
+
+   action of G:  h.u~ = chi_u(h) u~ in E_7............. YES

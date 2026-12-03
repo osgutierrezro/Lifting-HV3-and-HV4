@@ -1,0 +1,20 @@
+Computing the Groebner bases of E_5, E_6 and E_7 ...
+============================================================================
+ HV4 - relations of the liftings        case C:  q1 = i
+============================================================================
+
+Step k = 5   (stratum G'_5:  t = y14^2 - lambda4 y14,  g_r = (g_1 g_4)^2)
+   delta_5(t) - g_r (x) t has right factor 1................. YES
+   hat a_5 equals the formula of Remark rem:hat-a5-HV4....... YES
+          \hat a_5 = a_{14}^2-\lambda_4a_{14}+\lambda_0q_1\big(a_1a_2\,g_4^2+q_1^2\,a_3a_2\,g_5^2\big)-\lambda_1\lambda_2q_1^2(1-g_1^2)\,g_4g_5
+
+Step k = 6   (stratum G'_6:  t = t'_2,  g_r = g_1 g_4 g_2 g_4)
+   delta_6(t) - g_r (x) t has right factor 1................. YES
+   hat a_6 equals the formula of Remark rem:hat-a5-HV4....... YES
+          \hat a_6 = r'_2(a)-\lambda_4\textstyle\sum_i a_{i4}+\lambda_0\lambda_3q_1(1-g_1g_3)\,g_4^2+3\lambda_0\lambda_2q_1^3(1-g_1^2)\,g_5^2-\lambda_1\lambda_3q_1^2(1-g_1g_2)\,g_4g_5
+
+Step k = 7   (stratum G'_7:  t = u~,  g_r = (g_1 g_3 g_4)^2)   [reference]
+   hat a_7 = u~(a) + (the following terms),  with eps^b g^a z^c
+   (g_1 = g, g_2 = g eps, g_3 = g eps^2, g_4 = eps z, g_5 = eps^2 z):
+          0
+   (correct in L_7, not necessarily the simplest expression)

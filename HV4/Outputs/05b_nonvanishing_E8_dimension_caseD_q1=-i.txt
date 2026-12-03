@@ -1,0 +1,12 @@
+Computing the Groebner basis of E_8 ...
+============================================================================
+ HV4 - E(lambda) = E_8(lambda)        case D:  q1 = -i
+============================================================================
+   Groebner basis J with 24 elements.
+   no element of J is constant (1 is not in the ideal)........... YES
+   every element of J is monic................................... YES
+   coefficients of J are polynomials in the lambdas.............. YES
+   dim E_8(lambda)  (expected 2304).............................. 2304
+
+   => E(lambda) != 0 and dim E(lambda) = 2304 = dim B(HV4)
+      for EVERY value of the lambdas in this case.

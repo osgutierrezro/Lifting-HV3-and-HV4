@@ -1,0 +1,33 @@
+Computing the Groebner bases of E_5, E_6 and E_7 ...
+============================================================================
+ HV4 - relations of the liftings        case A:  q1 = -1
+============================================================================
+
+Step k = 5   (stratum G'_5:  t = y14^2 - lambda4 y14,  g_r = (g_1 g_4)^2)
+   delta_5(t) - g_r (x) t has right factor 1................. YES
+   hat a_5 equals the formula of Remark rem:hat-a5-HV4....... YES
+          \hat a_5 = a_{14}^2-\lambda_4a_{14}+\lambda_0q_1\big(a_1a_2\,g_4^2+q_1^2\,a_3a_2\,g_5^2\big)-\lambda_1\lambda_2q_1^2(1-g_1^2)\,g_4g_5
+
+Step k = 6   (stratum G'_6:  t = t'_2,  g_r = g_1 g_4 g_2 g_4)
+   delta_6(t) - g_r (x) t has right factor 1................. YES
+   hat a_6 equals the formula of Remark rem:hat-a5-HV4....... YES
+          \hat a_6 = r'_2(a)-\lambda_4\textstyle\sum_i a_{i4}+\lambda_0\lambda_3q_1(1-g_1g_3)\,g_4^2+3\lambda_0\lambda_2q_1^3(1-g_1^2)\,g_5^2-\lambda_1\lambda_3q_1^2(1-g_1g_2)\,g_4g_5
+
+Step k = 7   (stratum G'_7:  t = u~,  g_r = (g_1 g_3 g_4)^2)   [reference]
+   hat a_7 = u~(a) + (the following terms),  with eps^b g^a z^c
+   (g_1 = g, g_2 = g eps, g_3 = g eps^2, g_4 = eps z, g_5 = eps^2 z):
+          \big((-5/3\lambda_4^2)\,a_2a_1 + (-5/3\lambda_3\lambda_4)\,a_2a_5 + (-3\lambda_4^2)\,a_1a_2 + (5/3\lambda_3\lambda_4)\,a_1a_4 + (-5/3\lambda_3\lambda_4)\,a_5a_1 + (5/3\lambda_3\lambda_4)\,a_4a_2 + (-1/3\lambda_2\lambda_4^2)\big)\,\epsilon g z
+          + (1/3\lambda_2\lambda_4^2-2/3\lambda_3\lambda_4^2)\,\epsilon g^3 z
+          + (10/3\lambda_2\lambda_4^2)\,g^3 z
+          + \big((-2\lambda_4^2)\,a_2a_1 + (6\lambda_0\lambda_2+2\lambda_0\lambda_3+2\lambda_1\lambda_3+2\lambda_6)\,a_1a_3 + (-\lambda_0\lambda_2\lambda_3-1/3\lambda_0\lambda_3^2-1/3\lambda_1\lambda_3^2+5/3\lambda_3\lambda_4^2-1/3\lambda_3\lambda_6)\big)\,\epsilon g^2 z^2
+          + (-8\lambda_0\lambda_2\lambda_3-6\lambda_1\lambda_2^2-\lambda_2\lambda_4^2-6\lambda_2\lambda_5)\,g^2 z^2
+          + \big((6\lambda_0\lambda_2+2\lambda_0\lambda_3+2\lambda_1\lambda_3+2\lambda_4^2+2\lambda_6)\,a_2a_3 + (2\lambda_4^2)\,a_1a_2 + (-\lambda_0\lambda_2\lambda_3-1/3\lambda_0\lambda_3^2-1/3\lambda_1\lambda_3^2-1/3\lambda_3\lambda_4^2-1/3\lambda_3\lambda_6)\big)\,\epsilon^2 g^2 z^2
+          + (8\lambda_0\lambda_2\lambda_3+3\lambda_1\lambda_2^2+\lambda_1\lambda_3^2-1/3\lambda_2\lambda_4^2+2/3\lambda_3\lambda_4^2+6\lambda_2\lambda_5+2/3\lambda_3\lambda_6)\,g^4 z^2
+          + (4/3\lambda_2\lambda_4^2)\,g^2
+          + \big((-6\lambda_0\lambda_2)\,a_2a_3 + (\lambda_0\lambda_2\lambda_3+1/3\lambda_0\lambda_3^2)\big)\,\epsilon^2 z^2
+          + \big((-1/3\lambda_4^2)\,a_2a_3 + (6\lambda_4^2)\,a_2a_1 + (6\lambda_4^2)\,a_1a_3 + (-1/3\lambda_4^2)\,a_1a_2 + (-2/3\lambda_3\lambda_4)\,a_1a_5 + (2/3\lambda_3\lambda_4)\,a_1a_4 + (-2/3\lambda_3\lambda_4)\,a_5a_1 + (2/3\lambda_3\lambda_4)\,a_4a_1 + (-10/3\lambda_2\lambda_4^2-2\lambda_3\lambda_4^2)\big)\,g z
+          + (1/3\lambda_3\lambda_4^2)\,\epsilon^2 g^2
+          + \big((-1/3\lambda_4^2)\,a_2a_1 + (-2/3\lambda_4^2)\,a_1a_3 + (1/3\lambda_3\lambda_4^2)\big)\,\epsilon^2 g z
+          + (3\lambda_1\lambda_2^2-1/3\lambda_1\lambda_3^2)\,z^2
+          + \big((-6\lambda_0\lambda_2)\,a_1a_3 + (\lambda_0\lambda_2\lambda_3+1/3\lambda_0\lambda_3^2)\big)\,\epsilon z^2
+   (correct in L_7, not necessarily the simplest expression)

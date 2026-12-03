@@ -1,0 +1,76 @@
+============================================================================
+ HV4 - action of G        (q1 free, q2 = q1^-2)
+============================================================================
+(A)  g_r . r = r  for every relation r in G'
+   x1^2     holds in T
+   x2^2     holds in T
+   x3^2     holds in T
+   r2       holds in T
+   r3       holds in T
+   x4^2     holds in T
+   x5^2     holds in T
+   s        holds in T
+   R1       holds in T
+   R2       holds in T
+   R3       holds in T
+   x14^2    holds in T
+   r'2      holds in T
+   r'3      holds in T
+   u        holds in T
+
+(B)  Action of g, eps, z on the strata
+   Stratum G'0:
+      g . x4^2 = (1) x5^2                holds in T
+      g . x5^2 = (q2^2) x4^2             holds in T
+      eps . x4^2 = (1) x4^2              holds in T
+      eps . x5^2 = (1) x5^2              holds in T
+      z . x4^2 = (1) x4^2                holds in T
+      z . x5^2 = (1) x5^2                holds in T
+   Stratum G'1:
+      g . s = (q2) s                     holds in T
+      eps . s = (1) s                    holds in T
+      z . s = (1) s                      holds in T
+   Stratum G'2:
+      g . x1^2 = (1) x1^2                holds in T
+      g . x2^2 = (1) x3^2                holds in T
+      g . x3^2 = (1) x2^2                holds in T
+      eps . x1^2 = (1) x2^2              holds in T
+      eps . x2^2 = (1) x3^2              holds in T
+      eps . x3^2 = (1) x1^2              holds in T
+      z . x1^2 = (q1^2) x1^2             holds in T
+      z . x2^2 = (q1^2) x2^2             holds in T
+      z . x3^2 = (q1^2) x3^2             holds in T
+   Stratum G'3:
+      g . r2 = (1) r3                    holds in T
+      g . r3 = (1) r2                    holds in T
+      eps . r2 = (1) r2                  holds in T
+      eps . r3 = (1) r3                  holds in T
+      z . r2 = (q1^2) r2                 holds in T
+      z . r3 = (q1^2) r3                 holds in T
+   Stratum G'4:
+      g . R1 = (-q1^-1) R2               holds in T
+      g . R2 = (-q1^-1) R1               holds in T
+      g . R3 = (-q1^-1) R3               holds in T
+      eps . R1 = (1) R2                  holds in T
+      eps . R2 = (1) R3                  holds in T
+      eps . R3 = (1) R1                  holds in T
+      z . R1 = (-q1) R1                  holds in T
+      z . R2 = (-q1) R2                  holds in T
+      z . R3 = (-q1) R3                  holds in T
+   Stratum G'5:
+      g . x14^2 = (q1^-2) x14^2          holds modulo previous strata
+      eps . x14^2 = (1) x14^2            holds modulo previous strata
+      z . x14^2 = (q1^2) x14^2           holds in T
+   Stratum G'6:
+      g . r'2 = (q1^-2) r'3              holds modulo previous strata
+      g . r'3 = (q1^-2) r'2              holds modulo previous strata
+      eps . r'2 = (1) r'2                holds in T
+      eps . r'3 = (1) r'3                holds in T
+      z . r'2 = (q1^2) r'2               holds in T
+      z . r'3 = (q1^2) r'3               holds in T
+   Stratum G'7:
+      g . u = (q2) u                     holds modulo previous strata
+      eps . u = (1) u                    holds modulo previous strata
+      z . u = (q1^4) u                   holds in T
+
+   => All the identities hold.

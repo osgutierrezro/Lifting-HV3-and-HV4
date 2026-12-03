@@ -1,0 +1,30 @@
+============================================================================
+ HV4 - presentation of B(HV4)        (q1 free, q2 = q1^-2)
+============================================================================
+Computing the Groebner basis of <G'> ...
+   1 is not in <G'>.............................................. YES
+   dim T(HV4)/<G'>  (expected 2304).............................. 2304
+   Hilbert series equals the expected one........................ YES
+      Hilbert series (degrees 0, 1, 2, ...): [1, 5, 14, 31, 58, 95, 140, 187, 229, 258, 268, 258, 229, 187, 140, 95, 58, 31, 14, 5, 1]
+   denominators in the Groebner basis: only powers of q1......... YES
+
+Minimality of G'  (is r in <G' \ {r}>?):
+   x1^2                     (degree 2) -> essential
+   x2^2                     (degree 2) -> essential
+   x3^2                     (degree 2) -> essential
+   x1x2+x2x3+x3x1           (degree 2) -> essential
+   x1x3+x2x1+x3x2           (degree 2) -> essential
+   x4^2                     (degree 2) -> essential
+   x5^2                     (degree 2) -> essential
+   x4x5+x5x4                (degree 2) -> essential
+   x14+q1 x35               (degree 2) -> essential
+   x24+q1 x15               (degree 2) -> essential
+   x34+q1 x25               (degree 2) -> essential
+   x14^2                    (degree 4) -> essential
+   x14x24+x24x34+x34x14     (degree 4) -> essential
+   x14x34+x24x14+x34x24     (degree 4) -> essential
+   x134x214+x214x134        (degree 6) -> essential
+
+   denominators in the truncated bases: only powers of q1........ YES
+
+   => <G'> = J(HV4) and G' is a minimal set of generators, for every q1 != 0.

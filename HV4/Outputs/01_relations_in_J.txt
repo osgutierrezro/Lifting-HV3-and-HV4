@@ -1,0 +1,16 @@
+HV4: is every relation of G' zero in B(HV4)?  (q1 free, q2 = q1^-2)
+  x1^2                   in J: true
+  x2^2                   in J: true
+  x3^2                   in J: true
+  x1x2+x2x3+x3x1         in J: true
+  x1x3+x2x1+x3x2         in J: true
+  x4^2                   in J: true
+  x5^2                   in J: true
+  x4x5+x5x4              in J: true
+  x14+q1 x35             in J: true
+  x24+q1 x15             in J: true
+  x34+q1 x25             in J: true
+  x14^2                  in J: true
+  x14x24+x24x34+x34x14   in J: true
+  x14x34+x24x14+x34x24   in J: true
+  x134x214+x214x134      in J: true

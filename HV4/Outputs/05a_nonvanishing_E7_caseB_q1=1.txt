@@ -1,0 +1,11 @@
+Computing the Groebner basis of E_7 ...
+============================================================================
+ HV4 - non-vanishing of E_7(lambda)        case B:  q1 = 1
+============================================================================
+   Groebner basis J with 23 elements.
+   no element of J is constant (1 is not in the ideal)........... YES
+   every element of J is monic................................... YES
+   coefficients of J are polynomials in the lambdas.............. YES
+
+   => E_7(lambda) != 0 for EVERY value of the lambdas in this case,
+      hence E_k(lambda) != 0 for every k <= 7.
