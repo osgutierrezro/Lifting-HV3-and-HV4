@@ -1,0 +1,16 @@
+Computing the Groebner bases of E_5 and E_6 ...
+============================================================================
+ HV3 - relations of the liftings        case: q1=1
+============================================================================
+
+Step k = 5   (stratum G_5:  t = y14^2 - lambda4 y14,  g_r = g_1^2 g_4^2)
+   delta_5(t) - g_r (x) t has right factor 1................. YES
+   hat a_5 equals the formula of Remark rem:hat-a5........... YES
+          \hat a_5 = a_{14}^2-\lambda_4a_{14}-\lambda_1\lambda_2(1-g_1^2)\,g_4^2
+
+Step k = 6   (stratum G_6:  t = u~,  g_r = g_1^4 g_4^2)   [reference]
+   hat a_6 = u~(a) + (the following terms),  with eps^b g^a z^c  (g_1 = g, g_4 = z):
+          (-6\lambda_1\lambda_2^2-6\lambda_2\lambda_5)\,g^2 z^2
+          + (3\lambda_1\lambda_2^2+\lambda_1\lambda_3^2+6\lambda_2\lambda_5)\,g^4 z^2
+          + (3\lambda_1\lambda_2^2-\lambda_1\lambda_3^2)\,z^2
+   (correct in L_6, not necessarily the simplest expression)

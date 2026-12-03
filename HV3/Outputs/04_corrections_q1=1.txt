@@ -1,0 +1,18 @@
+Computing Groebner bases ...
+============================================================================
+ HV3 - correction terms        case: q1=1
+============================================================================
+
+Step k = 6   (stratum G_5,  r = x14^2;  in E_5 (x) B_5)
+   Does rho(t) = t (x) 1 + 1 (x) r hold?
+   without correction:  t = y14^2...................... YES
+   with correction:     t = y14^2 - lambda4 y14........ YES
+      t = y_{14}^2-\lambda_4\,y_{14}
+
+Step k = 7   (stratum G_6,  r = u;  in E_6 (x) B_6)
+   Does rho(t) = t (x) 1 + 1 (x) r hold?
+   without correction:  t = u_y........................ NO  (left-over terms with lambda3)
+   with correction:     t = u~......................... YES
+      \tilde u = u_y-\tfrac{\lambda_3}{1-\omega}\big(y_{124}Y+Yy_{124}\big)-\tfrac{\lambda_3}{1-\omega^2}\big(y_{134}Y+Yy_{134}\big)-2\omega\lambda_4\big(y_{124}y_1+y_1y_{124}\big),\qquad Y=y_4+q_1y_5
+
+   action of G:  g.u~ = eps.u~ = z.u~ = u~ in E_6...... YES

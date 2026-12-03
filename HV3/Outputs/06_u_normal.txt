@@ -1,0 +1,14 @@
+Computing the Groebner basis of B_6 (truncated at degree 7) ...
+============================================================================
+ HV3 - u is normal in B_6:  is (ad_c x_k)(u) = 0 ?
+============================================================================
+   (ad_c x1)(u) = 0 in B_6................................... YES
+   (ad_c x2)(u) = 0 in B_6................................... YES
+   (ad_c x3)(u) = 0 in B_6................................... YES
+   (ad_c x4)(u) = 0 in B_6................................... YES
+   (ad_c x5)(u) = 0 in B_6................................... YES
+
+   denominators in the Groebner basis: only powers of q1..... YES
+
+   => (ad_c x_k)(u) = 0 in B_6 for k = 1,...,5 and every q1 != 0,
+      i.e. u is normal in B_6.

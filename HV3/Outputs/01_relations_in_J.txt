@@ -1,0 +1,16 @@
+HV3: is every relation of G zero in B(HV3)?  (q1 free, q2 = q1^-2)
+  x1^2                   in J: true
+  x2^2                   in J: true
+  x3^2                   in J: true
+  x4^2                   in J: true
+  x5^2                   in J: true
+  x1x2+x3x1+x2x3         in J: true
+  x1x3+x2x1+x3x2         in J: true
+  x4x5+x5x4              in J: true
+  x14+q1 x15             in J: true
+  x24+w q1 x25           in J: true
+  x34+w^2 q1 x35         in J: true
+  x14^2                  in J: true
+  x24^2                  in J: true
+  x34^2                  in J: true
+  x124x134+x134x124      in J: true
